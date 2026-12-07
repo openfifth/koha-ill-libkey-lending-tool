@@ -243,8 +243,8 @@ sub create {
         field_map_json => to_json( $self->fieldmap() )
     };
 
-    # Check for borrowernumber, but only if we're not receiving an OpenURL
-    if ( !$other->{openurl}
+    # Check for borrowernumber, but not on the initial OpenURL stage
+    if ( !( $other->{openurl} && ( !$stage || $stage eq 'init' ) )
         && ( !$other->{borrowernumber} && defined( $other->{cardnumber} ) ) )
     {
         $response->{cardnumber} = $other->{cardnumber};
