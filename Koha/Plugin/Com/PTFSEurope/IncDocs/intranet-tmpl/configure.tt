@@ -177,7 +177,7 @@
                                                     [% END %]
                                                 [% END %]
                                             </select>
-                                            <a href="#" class="library_limitation" data-bs-toggle="tooltip" title="The status alias that will be set for completed requests found locally not through Open Access"><i class="fa-solid fa-circle-question"></i></a>
+                                            <a href="#" class="library_limitation" data-bs-toggle="tooltip" title="The status alias that will be set for completed requests found locally not through Open Access. Also used when IncDocs does not say whether the article is Open Access"><i class="fa-solid fa-circle-question"></i></a>
                                         </li>
                                     </ol>
                                 </div>
